@@ -1,0 +1,27 @@
+{
+  "slug": "BlueStar600",
+  "name": "BlueStar600",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/BlueStar600",
+  "manualUrl": "https://github.com/warrior-audio-labs/BlueStar600",
+  "sourceUrl": "https://github.com/warrior-audio-labs/BlueStar600",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "BlueStar600",
+      "name": "BlueStar600",
+      "description": "Accessible dual-oscillator analog-style synthesizer voice with transistor ladder filter, diode feedback and full modulation routing for RackAccess.",
+      "tags": [
+        "Oscillator",
+        "Synthesizer",
+        "Utility"
+      ]
+    }
+  ]
+}
