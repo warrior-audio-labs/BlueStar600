@@ -25,16 +25,16 @@
 <text x="270" y="129" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Env amt</text>
 <text x="345" y="129" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Mod2 depth</text>
 <text x="420" y="129" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Mod2 src</text>
-<text x="45" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Attack</text>
-<text x="120" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Decay</text>
-<text x="195" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Sustain</text>
-<text x="270" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Release</text>
-<text x="345" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Mode</text>
-<text x="45" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Attack</text>
-<text x="120" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Decay</text>
-<text x="195" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Sustain</text>
-<text x="270" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Release</text>
-<text x="345" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Inv/LFO</text>
+<text x="45" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">FiltEnv1 Atk</text>
+<text x="120" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">FiltEnv1 Dec</text>
+<text x="195" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">FiltEnv1 Sus</text>
+<text x="270" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">FiltEnv1 Rel</text>
+<text x="345" y="164" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">FiltEnv1 Mode</text>
+<text x="45" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">AmpEnv2 Atk</text>
+<text x="120" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">AmpEnv2 Dec</text>
+<text x="195" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">AmpEnv2 Sus</text>
+<text x="270" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">AmpEnv2 Rel</text>
+<text x="345" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">AmpEnv2 Inv/LFO</text>
 <text x="420" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Trig</text>
 <text x="495" y="199" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Drone/Mstr</text>
 <text x="45" y="234" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">XMod</text>
