@@ -771,7 +771,7 @@ struct BlueStar600Widget : ModuleWidget {
 		addParam(createParamCentered<CKSS>(Vec(420.f, 215.f), module, BlueStar600::ENV2_TRIGGER_PARAM));
 		addParam(createParamCentered<CKSSThree>(Vec(495.f, 215.f), module, BlueStar600::ENV2_DRONE_MASTER_PARAM));
 
-		// XMod and LFO row
+		// XMod / LFO row (grouped)
 		addParam(createParamCentered<CKSSThree>(Vec(45.f, 250.f), module, BlueStar600::XMOD_DEST_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(120.f, 250.f), module, BlueStar600::LFO_RATE_PARAM));
 		addParam(createParamCentered<CKSS>(Vec(195.f, 250.f), module, BlueStar600::LFO_SYNC_PARAM));
@@ -779,18 +779,18 @@ struct BlueStar600Widget : ModuleWidget {
 		addParam(createParamCentered<RoundBlackKnob>(Vec(345.f, 250.f), module, BlueStar600::LFO1_DEPTH_PARAM));
 		addParam(createParamCentered<CKSSThree>(Vec(420.f, 250.f), module, BlueStar600::LFO1_DEST_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(495.f, 250.f), module, BlueStar600::LFO2_DEPTH_PARAM));
-
-		// LFO destination 2, amplifier and tuning row
 		addParam(createParamCentered<CKSSThree>(Vec(45.f, 285.f), module, BlueStar600::LFO2_DEST_PARAM));
+
+		// Amplifier and tuning row
 		addParam(createParamCentered<CKSSThree>(Vec(120.f, 285.f), module, BlueStar600::AMP_OVERDRIVE_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(195.f, 285.f), module, BlueStar600::AMP_VOLUME_PARAM));
 		addParam(createParamCentered<RoundBlackSnapKnob>(Vec(270.f, 285.f), module, BlueStar600::MASTER_TUNE_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(345.f, 285.f), module, BlueStar600::BEND_RANGE_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(420.f, 285.f), module, BlueStar600::GLIDE_PARAM));
 		addParam(createParamCentered<RoundBlackKnob>(Vec(495.f, 285.f), module, BlueStar600::DYNAMICS_PARAM));
-
-		// Env1>PW1 and modulation input jacks row
 		addParam(createParamCentered<RoundBlackKnob>(Vec(45.f, 320.f), module, BlueStar600::ENV1_PW1_PARAM));
+
+		// Modulation input jacks row
 		addInput(createInputCentered<PJ301MPort>(Vec(120.f, 320.f), module, BlueStar600::IN_VOCT));
 		addInput(createInputCentered<PJ301MPort>(Vec(195.f, 320.f), module, BlueStar600::IN_GATE));
 		addInput(createInputCentered<PJ301MPort>(Vec(270.f, 320.f), module, BlueStar600::IN_FILTER_CV));
