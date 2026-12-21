@@ -338,13 +338,13 @@ struct BlueStar600 : Module {
 				case 1: {
 					float c = coeff(aSec, sr);
 					level += (1.f - c) * (1.f - level);
-					if (++seg >= segSamples(aSec, sr) || level >= 0.999f) { level = 1.f; stage = 2; seg = 0; }
+					if (level >= 0.9995f) { level = 1.f; stage = 2; seg = 0; }
 					break;
 				}
 				case 2: {
 					float c = coeff(dSec, sr);
 					level += (1.f - c) * (sus - level);
-					if (++seg >= segSamples(dSec, sr) || std::fabs(level - sus) < 0.001f) { level = sus; stage = 3; seg = 0; }
+					if (std::fabs(level - sus) < 0.0005f) { level = sus; stage = 3; seg = 0; }
 					break;
 				}
 				case 3: {
@@ -355,7 +355,7 @@ struct BlueStar600 : Module {
 				case 4: {
 					float c = coeff(rSec, sr);
 					level += (1.f - c) * (0.f - level);
-					if (++seg >= segSamples(rSec, sr) || level <= 0.001f) { level = 0.f; stage = 0; seg = 0; }
+					if (level <= 0.00001f) { level = 0.f; stage = 0; seg = 0; }
 					break;
 				}
 				default: level = 0.f; break;
